@@ -14,8 +14,8 @@ On the side, I take photos for a hobby, feel free to check out [my page](https:/
 ### Featured
 
 <!-- FEATURED:START -->
-- **[Asclexis](https://github.com/BrooklynD23/Asclexis)**: Asclexis: a local-first medical results companion. Import documents, verify extracted data, see trends, get cited explanations. · `Python`
 - **[brand-studio](https://github.com/BrooklynD23/brand-studio)**: Brand Studio: local companion app for brand-consistent marketing assets \(private\) · `Python`
+- **[Asclexis](https://github.com/BrooklynD23/Asclexis)**: Asclexis: a local-first medical results companion. Import documents, verify extracted data, see trends, get cited explanations. · `Python`
 - **[ColorClash](https://github.com/BrooklynD23/ColorClash)**: No description yet. · `TypeScript`
 <!-- FEATURED:END -->
 
