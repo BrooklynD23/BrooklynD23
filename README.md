@@ -14,8 +14,8 @@ On the side, I take photos for a hobby, feel free to check out [my page](https:/
 ### Featured
 
 <!-- FEATURED:START -->
-- **[ColorClash](https://github.com/BrooklynD23/ColorClash)**: No description yet. · `TypeScript`
 - **[Mods-Tool-Stellaris](https://github.com/BrooklynD23/Mods-Tool-Stellaris)**: No description yet. · `Rust`
+- **[ColorClash](https://github.com/BrooklynD23/ColorClash)**: No description yet. · `TypeScript`
 - **[Asclexis](https://github.com/BrooklynD23/Asclexis)**: Asclexis: a local-first medical results companion. Import documents, verify extracted data, see trends, get cited explanations. · `Python`
 <!-- FEATURED:END -->
 
