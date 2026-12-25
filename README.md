@@ -14,8 +14,8 @@ On the side, I take photos for a hobby, feel free to check out [my page](https:/
 ### Featured
 
 <!-- FEATURED:START -->
-- **[DroneOS-Mission-Copilot](https://github.com/BrooklynD23/DroneOS-Mission-Copilot)**: No description yet. · `HTML`
 - **[Asclexis](https://github.com/BrooklynD23/Asclexis)**: Asclexis: a local-first medical results companion. Import documents, verify extracted data, see trends, get cited explanations. · `Python`
+- **[DroneOS-Mission-Copilot](https://github.com/BrooklynD23/DroneOS-Mission-Copilot)**: No description yet. · `HTML`
 - **[Herculean](https://github.com/BrooklynD23/Herculean)**: No description yet.
 <!-- FEATURED:END -->
 
