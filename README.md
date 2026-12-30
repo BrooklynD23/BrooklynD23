@@ -14,8 +14,8 @@ On the side, I take photos for a hobby, feel free to check out [my page](https:/
 ### Featured
 
 <!-- FEATURED:START -->
-- **[Stellaris-Adaptive-AI-Engine](https://github.com/BrooklynD23/Stellaris-Adaptive-AI-Engine)**: Open-source adaptive AI director for modded Stellaris 4.4: reshapes AI economy, fleets and posture to counter your play. No cheats. · `Python`
 - **[Asclexis](https://github.com/BrooklynD23/Asclexis)**: Asclexis: a local-first medical results companion. Import documents, verify extracted data, see trends, get cited explanations. · `Python`
+- **[Stellaris-Adaptive-AI-Engine](https://github.com/BrooklynD23/Stellaris-Adaptive-AI-Engine)**: Open-source adaptive AI director for modded Stellaris 4.4: reshapes AI economy, fleets and posture to counter your play. No cheats. · `Python`
 - **[ResourceHUD](https://github.com/BrooklynD23/ResourceHUD)**: ResourceHUD — Windows hardware telemetry HUD modified from DeskMon by Kinmanr-ops · `C#`
 <!-- FEATURED:END -->
 
